@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apple Music 小组件</string>
+    <string name="widget_label">Apple Music 小组件</string>
+    <string name="service_label">Apple Music 小组件监听</string>
+    <string name="widget_desc">显示 Apple Music 正在播放的歌曲，并可切换上一首、播放 / 暂停、下一首</string>
+    <string name="cover_desc">专辑封面</string>
+    <string name="prev">上一首</string>
+    <string name="next">下一首</string>
+    <string name="toggle">播放或暂停</string>
+    <string name="idle_sub">点按打开 Apple Music</string>
+    <string name="channel_name">播放状态条</string>
+    <string name="tile_label">Apple Music</string>
+</resources>
