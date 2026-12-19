@@ -51,7 +51,7 @@
 
 ## 📲 安装
 
-1. 下载 [dist/AMWidget-v1.6.apk](dist/AMWidget-v1.6.apk)
+1. 下载 [dist/AMWidget-v1.6.apk](dist/AMWidget-v1.6.apk)（或从 [Releases v1.6](https://github.com/1258930959-a11y/android-music-widget/releases/tag/v1.6) 下载附件）
 2. 手机点开安装（允许「安装未知来源应用」）
 3. 打开 App，按页面上的步骤：
    1. **通知使用权**：点「1 · 开启通知使用权」→ 系统列表里找到「Apple Music 小组件」并允许
